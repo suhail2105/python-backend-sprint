@@ -1,0 +1,12 @@
+nou = input("input a noun: ")
+nou2 = input("input a noun: ")
+act = input("input a kind of action: ")
+act2 = input("input a kind of action: ")
+act3 = input("input an action: ")
+act4=input("input an action: ")
+
+print(f"today i was walking on {nou}")
+print(f"suddenly i saw {nou2} doing something very {act}")
+print(f"as soon as {nou2} saw me it started to {act2}")
+print(f"the moment i saw him doing {act2} i got {act3}")
+print(f"looking at me, {act3} the {nou2} {act4}")
