@@ -17,6 +17,8 @@ A focused, daily coding sprint documenting my transition from **C programming** 
 | Day | File | Focus | Status |
 | :--- | :--- | :--- | :--- |
 | Day 1 | `madlibs.py` | `input()`, string variables, and f-strings | ✅ Complete |
+| Day 2 | `sip_calculator.py` | `while` validation, SIP math, and format specifiers | ✅ Complete |
+
 
 ---
 
