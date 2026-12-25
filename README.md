@@ -31,6 +31,7 @@ A focused, daily coding sprint documenting my transition from **C programming** 
 
 ### Run any script locally
 ```bash
-git clone [https://github.com/suhail2105/python-backend-sprint.git](https://github.com/suhail2105/python-backend-sprint.git)
+git clone https://github.com/suhail2105/python-backend-sprint.git
 cd python-backend-sprint
 py madlibs.py
+```
