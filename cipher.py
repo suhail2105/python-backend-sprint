@@ -29,18 +29,18 @@ def main():
     key = chars.copy()
     random.shuffle(key)
     while True:
-        enc = input("Input 'e' for encryption and 'd' for decryption (q to quit)?: ").strip().lower()
-        if enc == 'e':
+        choice = input("Input 'e' for encryption and 'd' for decryption (q to quit)?: ").strip().lower()
+        if choice == 'e':
             plain = input("Enter a message to encrypt: ")#encrypting
             encrypt(plain,chars,key)
-        elif enc == 'd':
+        elif choice == 'd':
             enc = input("Enter a message to decrypt: ")#decrypting
             decrypt(enc, chars, key)
-        elif enc == 'q':
+        elif choice == 'q':
             break
         else:
             print("Invalid input")
-            continue
+            
 
 
 if __name__ == '__main__':
