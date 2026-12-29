@@ -1,6 +1,3 @@
-import random
-import string
-
 def encrypt(plain, chars, key):
     encmsg = ""
     for char in plain:
@@ -9,7 +6,7 @@ def encrypt(plain, chars, key):
             encmsg += key[index]
         else:
             encmsg += char
-    print(f"Encrypted message: {encmsg}")
+    return encmsg
 
 
 def decrypt(enc, chars, key):
@@ -20,28 +17,6 @@ def decrypt(enc, chars, key):
             decmsg += chars[index]
         else:
             decmsg += char
-    print(f"Decrypted message: {decmsg}")
+    return decmsg
 
     
-def main():
-    chars = " " + string.ascii_letters + string.punctuation + string.digits
-    chars = list(chars)
-    key = chars.copy()
-    random.shuffle(key)
-    while True:
-        choice = input("Input 'e' for encryption and 'd' for decryption (q to quit)?: ").strip().lower()
-        if choice == 'e':
-            plain = input("Enter a message to encrypt: ")#encrypting
-            encrypt(plain,chars,key)
-        elif choice == 'd':
-            enc = input("Enter a message to decrypt: ")#decrypting
-            decrypt(enc, chars, key)
-        elif choice == 'q':
-            break
-        else:
-            print("Invalid input")
-            
-
-
-if __name__ == '__main__':
-    main()
