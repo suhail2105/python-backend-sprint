@@ -22,6 +22,8 @@ A focused, daily coding sprint documenting my transition from **C programming** 
 | Day 4 | `quiz_game.py` | Dynamic lists, nested loops, and input validation | ✅ Complete |
 | Day 5 | `receipt_maker.py` | CLI order & receipt generator with menu lookup, promo codes, tax/discount math, and `ORD-XXXX` IDs | ✅ Complete |
 | Day 6 | `cipher.py`, `cli.py` | Substitution cipher, modular split, `if __name__ == '__main__'`, and conventional commits | ✅ Complete |
+| Day 7 | `session.py`, `suite.py` | OOP session tracking (`ToolSession`), CLI launcher hub, and `subprocess` execution | ✅ Complete |
+
 
 
 ---
