@@ -7,16 +7,33 @@ def main():
     session = ToolSession(name or "Guest")
 
     while True:
-        option = input("1)Cipher\n2)Summary\n3)Exit\nInput option: ").strip()
+        option = input("1)Cipher\n2)Counter\n3)Create quiz\n4)Madlibs game\n5)Receipt maker\n6)SIP calculator\n7)Exit\nInput option: ").strip()
 
         if option == "1":
             subprocess.run([sys.executable, "cli.py"])
             session.record_run("cli.py")
 
         elif option == "2":
-            print(session.summary())
+            subprocess.run([sys.executable, "countdown_timer.py"])
+            session.record_run("countdown_timer.py")
 
         elif option == "3":
+            subprocess.run([sys.executable, "create_quiz.py"])
+            session.record_run("create_quiz.py")
+
+        elif option == "4":
+            subprocess.run([sys.executable, "madlibs.py"])
+            session.record_run("madlibs.py")
+
+        elif option == "5":
+            subprocess.run([sys.executable, "receipt_maker.py"])
+            session.record_run("receipt_maker.py")
+
+        elif option == "6":
+            subprocess.run([sys.executable, "sip_calculator.py"])
+            session.record_run("sip_calculator.py")
+
+        elif option == "7":
             print("Thank you for using our program !")
             break
 
