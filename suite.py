@@ -7,7 +7,7 @@ def main():
     session = ToolSession(name or "Guest")
 
     while True:
-        option = input("1)Cipher\n2)Counter\n3)Create quiz\n4)Madlibs game\n5)Receipt maker\n6)SIP calculator\n7)Exit\nInput option: ").strip()
+        option = input("1)Cipher\n2)Counter\n3)Create quiz\n4)Madlibs game\n5)Receipt maker\n6)SIP calculator\n7)Summary log\n8)Exit\nInput option: ").strip()
 
         if option == "1":
             subprocess.run([sys.executable, "cli.py"])
@@ -34,11 +34,16 @@ def main():
             session.record_run("sip_calculator.py")
 
         elif option == "7":
+            print(ToolSession.summary())
+            
+        elif option == "8":
             print("Thank you for using our program !")
             break
 
         else:
             print("Invalid option chosen !")
+
+print(ToolSession.summary())
 
 if __name__ == "__main__":
     main()
